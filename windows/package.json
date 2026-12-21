@@ -1,0 +1,37 @@
+{
+  "name": "claimwise-academy",
+  "version": "1.0.0",
+  "description": "ClaimWise Academy — AR & RCM Academy",
+  "main": "main.js",
+  "author": "ClaimWise Academy",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.claimwise.academy",
+    "productName": "ClaimWise Academy",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}
